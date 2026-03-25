@@ -1,0 +1,8 @@
+.env
+
+
+# Dependencies (Heavy Folders)
+/node_modules
+/vendor
+
+
